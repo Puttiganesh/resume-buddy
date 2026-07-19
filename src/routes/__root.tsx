@@ -85,15 +85,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Upload your resume PDF and get an instant AI-powered ATS score, missing skills, improvement tips, and job-role matching.",
       },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "AI Resume Analyzer" },
+      { property: "og:title", content: "AI Resume Analyzer — ATS Score & Improvement Tips" },
       {
         property: "og:description",
         content:
-          "Instant ATS score, missing skills, and job-role match for your resume — powered by AI.",
+          "Upload your resume PDF and get an instant AI-powered ATS score, missing skills, improvement tips, and job-role matching.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "AI Resume Analyzer — ATS Score & Improvement Tips" },
+      { name: "twitter:description", content: "Upload your resume PDF and get an instant AI-powered ATS score, missing skills, improvement tips, and job-role matching." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/dfa86127-493e-47a5-8fe0-4209bd84b4c0/id-preview-59f3301a--41bcf8f7-e8fa-4693-8918-b031f56e7495.lovable.app-1784475453643.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/dfa86127-493e-47a5-8fe0-4209bd84b4c0/id-preview-59f3301a--41bcf8f7-e8fa-4693-8918-b031f56e7495.lovable.app-1784475453643.png" },
     ],
     links: [
       {
